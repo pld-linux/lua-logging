@@ -1,3 +1,4 @@
+%undefine	_debugsource_packages
 # TODO
 # - noarch pkg?
 Summary:	LuaLogging provides a simple API to use logging features in Lua
@@ -5,7 +6,7 @@ Summary(hu.UTF-8):	LuaLogging egy egyszerű API-t biztosít naplózó funkciókh
 Summary(pl.UTF-8):	Łatwa w użyciu biblioteka LUA do generowania logów
 Name:		lua-logging
 Version:	1.1.4
-Release:	2
+Release:	3
 License:	BSD-like
 Group:		Development/Languages
 Source0:	http://luaforge.net/frs/download.php/2693/lualogging-%{version}.tar.gz
