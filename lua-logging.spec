@@ -5,13 +5,13 @@ Summary:	LuaLogging provides a simple API to use logging features in Lua
 Summary(hu.UTF-8):	LuaLogging egy egyszerű API-t biztosít naplózó funkciókhoz Lua-ban
 Summary(pl.UTF-8):	Łatwa w użyciu biblioteka LUA do generowania logów
 Name:		lua-logging
-Version:	1.1.4
-Release:	3
-License:	BSD-like
+Version:	1.8.2
+Release:	1
+License:	MIT
 Group:		Development/Languages
-Source0:	http://luaforge.net/frs/download.php/2693/lualogging-%{version}.tar.gz
-# Source0-md5:	72a8622748a525f5fb8ed23278326f80
-URL:		http://www.keplerproject.org/lualogging/
+Source0:	https://github.com/lunarmodules/lualogging/archive/v%{version}/lualogging-%{version}.tar.gz
+# Source0-md5:	95b77dcfde60f1e5a8b91194524bc863
+URL:		https://github.com/lunarmodules/lualogging
 BuildRequires:	lua51-devel
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
@@ -41,7 +41,7 @@ rm -rf $RPM_BUILD_ROOT
 
 %files
 %defattr(644,root,root,755)
-%doc README doc/us/*
+%doc README.md COPYRIGHT docs/*
 # XXX parent dir deps from where?
 %dir %{_datadir}/lua/5.1/logging
 %{_datadir}/lua/5.1/logging/*.lua
